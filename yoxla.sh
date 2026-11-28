@@ -1,7 +1,7 @@
 #!/bin/bash
 echo "Yoxlanılan servis: nginx"
-if systemctl is-active --quiet nginx; then
-    echo "nginx işləyir"
+if systemctl is-active --quiet ssh; then
+    echo "ssh işləyir"
 else
-    echo "nginx işləmir"
+    echo "ssh işləmir"
 fi
