@@ -1,4 +1,4 @@
-## Skriptlər
+# Server yoxlama skriptləri
 - fayl_info.sh
 - haqqimda.sh
 - salam2.sh
