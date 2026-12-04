@@ -1,4 +1,4 @@
-## Skriptlər
+# Şirkətin DevOps alətləri
 - fayl_info.sh
 - haqqimda.sh
 - salam2.sh
