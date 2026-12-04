@@ -1,4 +1,4 @@
-# Şirkətin DevOps alətləri
+# Şirkətin DevOps alətləri: server yoxlama skriptləri basliq
 - fayl_info.sh
 - haqqimda.sh
 - salam2.sh
